@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "project": "Sample_Project_RH850_S1_I2C_Empty_Boot16K_app",
+  "device": "R7F701684",
+  "role": "App",
+  "interface": "I2C",
+  "boot_reserved_bytes": 16384,
+  "partition_start": 16384,
+  "partition_capacity_bytes": 1032192,
+  "linked_program_bytes": 11726,
+  "linked_rom_data_bytes": 2093,
+  "linked_data_bytes": 13819,
+  "linked_address_span": 15360,
+  "remaining_partition_bytes": 1016832,
+  "partition_used_percent": 1.49,
+  "irq_entries": 512,
+  "flash_categories": [
+    {
+      "id": "fcl",
+      "bytes": 0,
+      "percent_of_span": 0.0
+    },
+    {
+      "id": "irq_table",
+      "bytes": 2048,
+      "percent_of_span": 13.33
+    },
+    {
+      "id": "startup",
+      "bytes": 838,
+      "percent_of_span": 5.46
+    },
+    {
+      "id": "flash_adapter",
+      "bytes": 0,
+      "percent_of_span": 0.0
+    },
+    {
+      "id": "flash_reader",
+      "bytes": 282,
+      "percent_of_span": 1.84
+    },
+    {
+      "id": "irq_support",
+      "bytes": 196,
+      "percent_of_span": 1.28
+    },
+    {
+      "id": "platform",
+      "bytes": 384,
+      "percent_of_span": 2.5
+    },
+    {
+      "id": "communication",
+      "bytes": 3424,
+      "percent_of_span": 22.29
+    },
+    {
+      "id": "printf",
+      "bytes": 5299,
+      "percent_of_span": 34.5
+    },
+    {
+      "id": "runtime",
+      "bytes": 996,
+      "percent_of_span": 6.48
+    },
+    {
+      "id": "application",
+      "bytes": 332,
+      "percent_of_span": 2.16
+    },
+    {
+      "id": "other",
+      "bytes": 20,
+      "percent_of_span": 0.13
+    },
+    {
+      "id": "gap",
+      "bytes": 1541,
+      "percent_of_span": 10.03
+    }
+  ],
+  "linked_ram_bytes": 7768,
+  "ram_sections": [
+    {
+      "name": ".bss",
+      "bytes": 1624,
+      "percent_of_linked_ram": 20.91
+    },
+    {
+      "name": ".stack.bss",
+      "bytes": 2048,
+      "percent_of_linked_ram": 26.36
+    },
+    {
+      "name": "READ_RAM.bss",
+      "bytes": 4096,
+      "percent_of_linked_ram": 52.73
+    }
+  ],
+  "additional_cookie_reservation_bytes": 16,
+  "inputs": {
+    "map": "DefaultBuild/Sample_Project_RH850_S1_I2C_Empty_Boot16K_app.map",
+    "map_sha256": "02868975add6b5d6d0b24b6fc495889a6c793681b301da7f4cec87fe1d01f0dd",
+    "srecord": "DefaultBuild/Sample_Project_RH850_S1_I2C_Empty_Boot16K_app.mot",
+    "srecord_sha256": "ad17a26a63897f62fc61f07a185b78d46bb5985ea0234d30319603d82227351c",
+    "image_summary_sha256": "0b33268c3d4984901809eeae35adecbef26b305602643f77bd1d0172447573ea"
+  },
+  "basis": "ROM categories use actual S-record bytes and map section/module ranges. Gaps complete the occupied address span. RAM allocations are separate; rounded percentage totals may differ slightly from100%.",
+  "hardware_validated": false
+}
